@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <!-- connectors: agents -> hub -> task board -->
+  <g stroke="#8A93A6" stroke-width="1.8" stroke-linecap="round">
+    <path d="M164 80 C 196 80 206 120 236 128"/>
+    <path d="M164 150 L 236 150"/>
+    <path d="M164 220 C 196 220 206 180 236 172"/>
+    <path d="M404 150 L 460 150"/>
+  </g>
+  <path d="M456 144 L 470 150 L 456 156 Z" fill="#8A93A6"/>
+
+  <!-- agent cards -->
+  <g>
+    <rect x="36" y="54" width="128" height="52" rx="14" fill="#5B7CFA" fill-opacity="0.16" stroke="#7E8AA8" stroke-width="1.6"/>
+    <circle cx="62" cy="80" r="9.5" fill="#5B7CFA"/>
+    <rect x="80" y="72" width="64" height="5" rx="2.5" fill="#98A3BA"/>
+    <rect x="80" y="84" width="42" height="5" rx="2.5" fill="#98A3BA" fill-opacity="0.7"/>
+  </g>
+  <g>
+    <rect x="36" y="124" width="128" height="52" rx="14" fill="#3EAE9B" fill-opacity="0.16" stroke="#7E8AA8" stroke-width="1.6"/>
+    <circle cx="62" cy="150" r="9.5" fill="#3EAE9B"/>
+    <rect x="80" y="142" width="64" height="5" rx="2.5" fill="#98A3BA"/>
+    <rect x="80" y="154" width="42" height="5" rx="2.5" fill="#98A3BA" fill-opacity="0.7"/>
+  </g>
+  <g>
+    <rect x="36" y="194" width="128" height="52" rx="14" fill="#D9A353" fill-opacity="0.18" stroke="#7E8AA8" stroke-width="1.6"/>
+    <circle cx="62" cy="220" r="9.5" fill="#D9A353"/>
+    <rect x="80" y="212" width="64" height="5" rx="2.5" fill="#98A3BA"/>
+    <rect x="80" y="224" width="42" height="5" rx="2.5" fill="#98A3BA" fill-opacity="0.7"/>
+  </g>
+
+  <!-- bus hub with message / task chips -->
+  <rect x="236" y="96" width="168" height="108" rx="26" fill="#5B7CFA" fill-opacity="0.14" stroke="#5B7CFA" stroke-width="2"/>
+  <g>
+    <rect x="254" y="112" width="132" height="22" rx="11" fill="#3EAE9B"/>
+    <circle cx="268" cy="123" r="3.6" fill="#EAF7F4"/>
+    <rect x="279" y="120.5" width="88" height="5" rx="2.5" fill="#EAF7F4" fill-opacity="0.85"/>
+  </g>
+  <g>
+    <rect x="254" y="139" width="132" height="22" rx="11" fill="#5B7CFA"/>
+    <circle cx="268" cy="150" r="3.6" fill="#EEF1FF"/>
+    <rect x="279" y="147.5" width="70" height="5" rx="2.5" fill="#EEF1FF" fill-opacity="0.85"/>
+  </g>
+  <g>
+    <rect x="254" y="166" width="132" height="22" rx="11" fill="#D9A353"/>
+    <circle cx="268" cy="177" r="3.6" fill="#FFF6E5"/>
+    <rect x="279" y="174.5" width="80" height="5" rx="2.5" fill="#FFF6E5" fill-opacity="0.85"/>
+  </g>
+
+  <!-- task board -->
+  <rect x="470" y="54" width="134" height="198" rx="18" stroke="#8A93A6" stroke-width="1.8"/>
+  <rect x="488" y="72" width="72" height="7" rx="3.5" fill="#98A3BA"/>
+
+  <g>
+    <rect x="486" y="94" width="102" height="42" rx="10" fill="#5B7CFA" fill-opacity="0.12" stroke="#7E8AA8" stroke-width="1.4"/>
+    <circle cx="502" cy="115" r="5" stroke="#98A3BA" stroke-width="1.8"/>
+    <rect x="514" y="107" width="56" height="5" rx="2.5" fill="#98A3BA"/>
+    <rect x="514" y="118" width="38" height="5" rx="2.5" fill="#98A3BA" fill-opacity="0.7"/>
+  </g>
+  <g>
+    <rect x="486" y="144" width="102" height="42" rx="10" fill="#D9A353" fill-opacity="0.14" stroke="#D9A353" stroke-width="1.4"/>
+    <circle cx="502" cy="165" r="5" fill="#D9A353"/>
+    <rect x="514" y="157" width="56" height="5" rx="2.5" fill="#98A3BA"/>
+    <rect x="514" y="168" width="38" height="5" rx="2.5" fill="#98A3BA" fill-opacity="0.7"/>
+  </g>
+  <g>
+    <rect x="486" y="194" width="102" height="42" rx="10" fill="#3EAE9B" fill-opacity="0.14" stroke="#3EAE9B" stroke-width="1.4"/>
+    <circle cx="502" cy="215" r="5" fill="#3EAE9B"/>
+    <path d="M499.4 215 L501.4 217 L504.8 213" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="514" y="207" width="56" height="5" rx="2.5" fill="#98A3BA"/>
+    <rect x="514" y="218" width="38" height="5" rx="2.5" fill="#98A3BA" fill-opacity="0.7"/>
+  </g>
+</svg>

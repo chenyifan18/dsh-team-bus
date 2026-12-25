@@ -1,0 +1,6 @@
+node_modules/
+*.tgz
+bus.json
+bus.json.*.tmp
+test-bus.json
+*.bak

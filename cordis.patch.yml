@@ -1,0 +1,7 @@
+# dsh-team-bus bundle patch: mounts the team bus plugin into the host composition.
+# The plugin starts a loopback-only HTTP broker and registers the bridge_* tools
+# in the shared tools registry, so every session of the profile can use the bus.
+- insert:
+    - id: dsh-team-bus
+      name: 'dsh-team-bus'
+      config: {}

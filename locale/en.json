@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Team bus",
+    "description": "Local message and task bus for multi-agent teams: every agent can send mailbox messages with read cursors, register itself, and create, claim and complete tasks on a shared loopback service (127.0.0.1, default port 8766). Registers the ten bridge_* tools and keeps its data in a JSON file under the profile directory. Identities are self-declared; any local process that can reach the port can act as any agent, so use it only for coordination on your own machine. Config: port, dataFile, agents (allowed names), admins (agents that may update or reassign any task).",
+    "detail": "docs/DETAIL.md"
+  }
+}
